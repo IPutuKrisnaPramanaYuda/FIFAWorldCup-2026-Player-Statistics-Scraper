@@ -1,0 +1,66 @@
+﻿Total headings: 73
+<h2> text=Contents
+<h2> text=Group A
+<h3> text=Czech Republic
+<h3> text=Mexico
+<h3> text=South Africa
+<h3> text=South Korea
+<h2> text=Group B
+<h3> text=Bosnia and Herzegovina
+<h3> text=Canada
+<h3> text=Qatar
+<h3> text=Switzerland
+<h2> text=Group C
+<h3> text=Brazil
+<h3> text=Haiti
+<h3> text=Morocco
+<h3> text=Scotland
+<h2> text=Group D
+<h3> text=Australia
+<h3> text=Paraguay
+<h3> text=Turkey
+<h3> text=United States
+<h2> text=Group E
+<h3> text=Curaτao
+<h3> text=Ecuador
+<h3> text=Germany
+<h3> text=Ivory Coast
+<h2> text=Group F
+<h3> text=Japan
+<h3> text=Netherlands
+<h3> text=Sweden
+<h3> text=Tunisia
+<h2> text=Group G
+<h3> text=Belgium
+<h3> text=Egypt
+<h3> text=Iran
+<h3> text=New Zealand
+<h2> text=Group H
+<h3> text=Cape Verde
+<h3> text=Saudi Arabia
+<h3> text=Spain
+<h3> text=Uruguay
+<h2> text=Group I
+<h3> text=France
+<h3> text=Iraq
+<h3> text=Norway
+<h3> text=Senegal
+<h2> text=Group J
+<h3> text=Algeria
+<h3> text=Argentina
+<h3> text=Austria
+<h3> text=Jordan
+<h2> text=Group K
+<h3> text=Colombia
+<h3> text=DR Congo
+<h3> text=Portugal
+<h3> text=Uzbekistan
+<h2> text=Group L
+<h3> text=Croatia
+<h3> text=England
+<h3> text=Ghana
+
+
+=== HEADING + NEXT SIBLING ===
+Total children mw-parser-output: 1
+  [0] <span> cls= | 

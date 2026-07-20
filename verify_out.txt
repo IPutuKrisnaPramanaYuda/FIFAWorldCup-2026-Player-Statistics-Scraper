@@ -1,0 +1,25 @@
+﻿Shape: (1248, 55)
+Tim unik: 48
+
+Distribusi posisi:
+position
+2df    422
+3mf    370
+4fw    311
+1gk    145
+Name: count, dtype: int64
+
+5 baris pertama:
+python : Traceback (most recent call last):
+At line:1 char:1
++ python verify_csv.py 2>&1 | Out-File -Encoding utf8 verify_out.txt; G ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\KRISNA\Documents\scraper\statistik_pemain_bola\verify_csv.py", line 11, in <module>
+    print(df[["player_name","country","group","position","age","jersey_number","club"]].head(5).to_string())
+  File "C:\Users\KRISNA\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u011b' in position 97: character maps to <undefined>

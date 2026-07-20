@@ -1,0 +1,23 @@
+﻿=== Test 1: Tournament 16 Seasons ===
+[200] Seasons
+[ERR] Seasons: Expecting value: line 1 column 1 (char 0)
+
+=== Test 2: Season 58210 (WC 2026 candidate) ===
+[200] season 58210
+[ERR] season 58210: Expecting value: line 1 column 1 (char 0)
+[200] season 57637
+[ERR] season 57637: Expecting value: line 1 column 1 (char 0)
+[200] season 57638
+[ERR] season 57638: Expecting value: line 1 column 1 (char 0)
+[200] season 59000
+[ERR] season 59000: Expecting value: line 1 column 1 (char 0)
+[200] season 59001
+[ERR] season 59001: Expecting value: line 1 column 1 (char 0)
+[200] season 60000
+[ERR] season 60000: Expecting value: line 1 column 1 (char 0)
+[200] season 62000
+[ERR] season 62000: Expecting value: line 1 column 1 (char 0)
+[200] season 63000
+[ERR] season 63000: Expecting value: line 1 column 1 (char 0)
+[200] season 64000
+[ERR] season 64000: Expecting value: line 1 column 1 (char 0)

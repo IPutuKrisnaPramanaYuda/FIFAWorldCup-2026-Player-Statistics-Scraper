@@ -1,0 +1,177 @@
+﻿Total elements: 128
+  GRP A
+    TEAM: Czech Republic
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 38: character maps to <undefined>
+    TEAM: Mexico
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 30: character maps to <undefined>
+    TEAM: South Africa
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 36: character maps to <undefined>
+    TEAM: South Korea
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 35: character maps to <undefined>
+  GRP B
+    TEAM: Bosnia and Herzegovina
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+    TEAM: Canada
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 30: character maps to <undefined>
+    TEAM: Qatar
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 29: character maps to <undefined>
+    TEAM: Switzerland
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 35: character maps to <undefined>
+  GRP C
+    TEAM: Brazil
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 30: character maps to <undefined>
+    TEAM: Haiti
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 29: character maps to <undefined>
+    TEAM: Morocco
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 31: character maps to <undefined>
+    TEAM: Scotland
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 32: character maps to <undefined>
+  GRP D
+    TEAM: Australia
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 33: character maps to <undefined>
+    TEAM: Paraguay
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 32: character maps to <undefined>
+    TEAM: Turkey
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 30: character maps to <undefined>
+    TEAM: United States
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 37: character maps to <undefined>
+  GRP E
+    TEAM: Curaτao
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 31: character maps to <undefined>
+    TEAM: Ecuador
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 31: character maps to <undefined>
+    TEAM: Germany
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 31: character maps to <undefined>
+    TEAM: Ivory Coast
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 35: character maps to <undefined>
+  GRP F
+    TEAM: Japan
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 29: character maps to <undefined>
+    TEAM: Netherlands
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 35: character maps to <undefined>
+    TEAM: Sweden
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 30: character maps to <undefined>
+    TEAM: Tunisia
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 31: character maps to <undefined>
+  GRP G
+    TEAM: Belgium
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 31: character maps to <undefined>
+    TEAM: Egypt
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 29: character maps to <undefined>
+    TEAM: Iran
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 28: character maps to <undefined>
+    TEAM: New Zealand
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 35: character maps to <undefined>
+  GRP H
+    TEAM: Cape Verde
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 34: character maps to <undefined>
+    TEAM: Saudi Arabia
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 36: character maps to <undefined>
+    TEAM: Spain
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 29: character maps to <undefined>
+    TEAM: Uruguay
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 31: character maps to <undefined>
+  GRP I
+    TEAM: France
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 30: character maps to <undefined>
+    TEAM: Iraq
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 28: character maps to <undefined>
+    TEAM: Norway
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 30: character maps to <undefined>
+    TEAM: Senegal
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 31: character maps to <undefined>
+  GRP J
+    TEAM: Algeria
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 31: character maps to <undefined>
+    TEAM: Argentina
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 33: character maps to <undefined>
+    TEAM: Austria
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 31: character maps to <undefined>
+    TEAM: Jordan
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 30: character maps to <undefined>
+  GRP K
+    TEAM: Colombia
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 32: character maps to <undefined>
+    TEAM: DR Congo
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 32: character maps to <undefined>
+    TEAM: Portugal
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 32: character maps to <undefined>
+    TEAM: Uzbekistan
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 34: character maps to <undefined>
+  GRP L
+    TEAM: Croatia
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 31: character maps to <undefined>
+    TEAM: England
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 31: character maps to <undefined>
+    TEAM: Ghana
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 29: character maps to <undefined>
+    TEAM: Panama
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 30: character maps to <undefined>
+    TEAM: Age
+    TEAM: Players
+    TEAM: Coaches
+    TEAM: Player representation by club
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 53: character maps to <undefined>
+    TEAM: Player representation by league system
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 62: character maps to <undefined>
+    TEAM: Player representation by club confederation
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 67: character maps to <undefined>
+    TEAM: Average age of squads
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 45: character maps to <undefined>
+    TEAM: Coach representation by country
+      TABLE err: 'charmap' codec can't encode character '\u2192' in position 55: character maps to <undefined>
+
+Total tim berhasil: 53
+  ('Czech Republic', 'A', 26)
+  ('Mexico', 'A', 26)
+  ('South Africa', 'A', 26)
+  ('South Korea', 'A', 26)
+  ('Bosnia and Herzegovina', 'B', 26)
+  ('Canada', 'B', 26)
+  ('Qatar', 'B', 26)
+  ('Switzerland', 'B', 26)
+  ('Brazil', 'C', 26)
+  ('Haiti', 'C', 26)
+  ('Morocco', 'C', 26)
+  ('Scotland', 'C', 26)
+  ('Australia', 'D', 26)
+  ('Paraguay', 'D', 26)
+  ('Turkey', 'D', 26)
+  ('United States', 'D', 26)
+  ('Curaτao', 'E', 26)
+  ('Ecuador', 'E', 26)
+  ('Germany', 'E', 26)
+  ('Ivory Coast', 'E', 26)
+  ('Japan', 'F', 26)
+  ('Netherlands', 'F', 26)
+  ('Sweden', 'F', 26)
+  ('Tunisia', 'F', 26)
+  ('Belgium', 'G', 26)
+  ('Egypt', 'G', 26)
+  ('Iran', 'G', 26)
+  ('New Zealand', 'G', 26)
+  ('Cape Verde', 'H', 26)
+  ('Saudi Arabia', 'H', 26)
+  ('Spain', 'H', 26)
+  ('Uruguay', 'H', 26)
+  ('France', 'I', 26)
+  ('Iraq', 'I', 26)
+  ('Norway', 'I', 26)
+  ('Senegal', 'I', 26)
+  ('Algeria', 'J', 26)
+  ('Argentina', 'J', 26)
+  ('Austria', 'J', 26)
+  ('Jordan', 'J', 26)
+  ('Colombia', 'K', 26)
+  ('DR Congo', 'K', 26)
+  ('Portugal', 'K', 26)
+  ('Uzbekistan', 'K', 26)
+  ('Croatia', 'L', 26)
+  ('England', 'L', 26)
+  ('Ghana', 'L', 26)
+  ('Panama', 'L', 26)
+  ('Player representation by club', 'L', 7)
+  ('Player representation by league system', 'L', 69)
+  ('Player representation by club confederation', 'L', 6)
+  ('Average age of squads', 'L', 6)
+  ('Coach representation by country', 'L', 27)

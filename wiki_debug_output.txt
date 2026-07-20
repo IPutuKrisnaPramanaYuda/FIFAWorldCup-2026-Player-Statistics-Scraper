@@ -1,0 +1,31 @@
+﻿Status: 200
+
+=== STRUKTUR HALAMAN ===
+
+
+=== WIKITABLE DETAILS ===
+Total wikitable: 53
+
+Table 0: (26, 7) - Kolom: ['No.', 'Pos.', 'Player', 'Date of birth (age)', 'Caps', 'Goals', 'Club']
+Table 0: Error - 'charmap' codec can't encode character '\u011b' in position 97: character maps to <undefined>
+
+Table 1: (26, 7) - Kolom: ['No.', 'Pos.', 'Player', 'Date of birth (age)', 'Caps', 'Goals', 'Club']
+   No. Pos.         Player         Date of birth (age)  Caps  Goals              Club
+0    1   GK    Ra·l Rangel  25 February 2000 (aged 26)    14      0       Guadalajara
+1    2   DF  Jorge Sßnchez  10 December 1997 (aged 28)    59      3              PAOK
+2    3   DF   CΘsar Montes  24 February 1997 (aged 29)    67      4  Lokomotiv Moscow
+
+Table 2: (26, 7) - Kolom: ['No.', 'Pos.', 'Player', 'Date of birth (age)', 'Caps', 'Goals', 'Club']
+   No. Pos.                     Player        Date of birth (age)  Caps  Goals               Club
+0    1   GK  Ronwen Williams (captain)  21 January 1992 (aged 34)    62      0  Mamelodi Sundowns
+1    2   DF           Thabang Matuludi  14 January 1999 (aged 27)     3      0     Polokwane City
+2    3   DF          Khulumani Ndamane  5 February 2004 (aged 22)     5      0  Mamelodi Sundowns
+
+Table 3: (26, 7) - Kolom: ['No.', 'Pos.', 'Player', 'Date of birth (age)', 'Caps', 'Goals', 'Club']
+   No. Pos.         Player          Date of birth (age)  Caps  Goals         Club
+0    1   GK  Kim Seung-gyu  30 September 1990 (aged 35)    87      0     FC Tokyo
+1    2   DF   Lee Han-beom       17 June 2002 (aged 23)     8      0  Midtjylland
+2    3   MF    Lee Gi-hyuk        7 July 2000 (aged 25)     3      0   Gangwon FC
+
+Table 4: (26, 7) - Kolom: ['No.', 'Pos.', 'Player', 'Date of birth (age)', 'Caps', 'Goals', 'Club']
+Table 4: Error - 'charmap' codec can't encode character '\u0107' in position 207: character maps to <undefined>

@@ -1,0 +1,129 @@
+﻿2026-07-20 11:53:49,758 [INFO] =================================================================
+2026-07-20 11:53:49,758 [INFO]   SCRAPER STATISTIK PEMAIN PIALA DUNIA FIFA 2026
+2026-07-20 11:53:49,758 [INFO]   Sumber: Wikipedia + FotMob API
+2026-07-20 11:53:49,759 [INFO] =================================================================
+2026-07-20 11:53:49,759 [INFO] 
+[FASE 1] Scraping data skuad 48 tim dari Wikipedia...
+2026-07-20 11:53:49,759 [INFO] [Wikipedia] Scraping: https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads
+2026-07-20 11:53:51,653 [WARNING] [Wikipedia] Tidak ada pemain berhasil diparsing.
+2026-07-20 11:53:51,653 [WARNING] Wikipedia squads kosong û pastikan koneksi internet aktif.
+2026-07-20 11:53:51,654 [INFO]   Total pemain di skuad: 0
+2026-07-20 11:53:51,654 [INFO] 
+[FASE 2] Scraping statistik turnamen dari Wikipedia...
+2026-07-20 11:53:51,654 [INFO] [Wiki Stats] https://en.wikipedia.org/wiki/2026_FIFA_World_Cup
+python : --- Logging error ---
+At line:1 char:1
++ python scraper.py 2>&1 | Out-File -Encoding utf8 run_output.txt; Get- ...
++ ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (--- Logging error ---:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Traceback (most recent call last):
+  File "C:\Users\KRISNA\AppData\Local\Programs\Python\Python312\Lib\logging\__init__.py", line 1163, in emit
+    stream.write(msg + self.terminator)
+  File "C:\Users\KRISNA\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 33: character maps to <undefined>
+Call stack:
+  File "C:\Users\KRISNA\Documents\scraper\statistik_pemain_bola\scraper.py", line 695, in <module>
+    main()
+  File "C:\Users\KRISNA\Documents\scraper\statistik_pemain_bola\scraper.py", line 633, in main
+    wiki_stats = scrape_wiki_tournament_stats(session)
+  File "C:\Users\KRISNA\Documents\scraper\statistik_pemain_bola\scraper.py", line 352, in scrape_wiki_tournament_stats
+    logger.info(f"  \u2192 Tabel top scorer: {df.shape}")
+Message: '  \u2192 Tabel top scorer: (4, 9)'
+Arguments: ()
+2026-07-20 11:53:58,980 [INFO] [Wiki Stats] https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_statistics
+2026-07-20 11:53:59,046 [WARNING] HTTP 429 [1/3]: https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_statistics
+2026-07-20 11:54:29,140 [WARNING] HTTP 429 [2/3]: https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_statistics
+2026-07-20 11:55:29,290 [WARNING] HTTP 429 [3/3]: https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_statistics
+2026-07-20 11:56:59,290 [INFO]   Tabel ditemukan: ['scorer']
+2026-07-20 11:56:59,291 [INFO] 
+[FASE 3] Mencoba ambil statistik dari FotMob API...
+2026-07-20 11:57:01,455 [WARNING] HTTP 404 [1/3]: https://www.fotmob.com/api/leagues?id=77&ccode3=USA
+2026-07-20 11:57:01,455 [WARNING]   Akses ditolak (404), skip URL ini.
+2026-07-20 11:57:03,777 [WARNING] HTTP 404 [1/3]: https://www.fotmob.com/api/leagues?id=1&ccode3=USA
+2026-07-20 11:57:03,777 [WARNING]   Akses ditolak (404), skip URL ini.
+2026-07-20 11:57:06,073 [WARNING] HTTP 404 [1/3]: https://www.fotmob.com/api/leagues?id=537&ccode3=USA
+2026-07-20 11:57:06,074 [WARNING]   Akses ditolak (404), skip URL ini.
+2026-07-20 11:57:07,951 [WARNING] HTTP 404 [1/3]: https://www.fotmob.com/api/leagues?id=538&ccode3=USA
+2026-07-20 11:57:07,951 [WARNING]   Akses ditolak (404), skip URL ini.
+2026-07-20 11:57:10,104 [WARNING] HTTP 404 [1/3]: https://www.fotmob.com/api/leagues?id=539&ccode3=USA
+2026-07-20 11:57:10,104 [WARNING]   Akses ditolak (404), skip URL ini.
+2026-07-20 11:57:10,104 [WARNING] [FotMob] Tidak menemukan WC2026 league ID.
+2026-07-20 11:57:10,105 [INFO]   FotMob: tidak ada data (akan skip)
+2026-07-20 11:57:10,105 [INFO] 
+[FASE 4] Menggabungkan semua sumber data...
+2026-07-20 11:57:10,129 [INFO] 
+[FASE 5] Ekspor ke CSV...
+2026-07-20 11:57:10,136 [INFO] 
+=================================================================
+2026-07-20 11:57:10,136 [INFO]   SCRAPING SELESAI!
+2026-07-20 11:57:10,136 [INFO] =================================================================
+2026-07-20 11:57:10,137 [INFO]   Total pemain  : 0
+2026-07-20 11:57:10,137 [INFO]   Total kolom   : 54
+2026-07-20 11:57:10,137 [INFO]   File utama    : statistik_pemain_pialadunia2026.csv
+2026-07-20 11:57:10,137 [INFO]   File kiper    : statistik_kiper_pialadunia2026.csv
+2026-07-20 11:57:10,137 [INFO] =================================================================
+
+=== PRATINJAU DATA (10 baris pertama) ===
+Empty DataFrame
+Columns: [player_name, country, group, position, age, jersey_number, club]
+Index: []
+
+=== SEMUA KOLOM (54) ===
+    1. player_name
+    2. country
+    3. group
+    4. position
+    5. age
+    6. birth_year
+    7. jersey_number
+    8. club
+    9. international_caps
+   10. international_goals
+   11. matches_played
+   12. starts
+   13. subs_on
+   14. subs_off
+   15. minutes_played
+   16. goals
+   17. goals_non_penalty
+   18. penalties_scored
+   19. penalties_attempted
+   20. assists
+   21. shots
+   22. shots_on_target
+   23. shots_on_target_pct
+   24. xg
+   25. xa
+   26. passes_completed
+   27. passes_attempted
+   28. pass_accuracy_pct
+   29. key_passes
+   30. crosses
+   31. passes_into_final_third
+   32. passes_into_penalty_area
+   33. crosses_into_penalty_area
+   34. progressive_passes
+   35. progressive_carries
+   36. tackles_won
+   37. interceptions
+   38. clearances
+   39. aerials_won
+   40. aerials_lost
+   41. blocks
+   42. errors
+   43. yellow_cards
+   44. red_cards
+   45. fouls_committed
+   46. fouls_drawn
+   47. offsides
+   48. penalties_won
+   49. penalties_conceded
+   50. saves
+   51. clean_sheets
+   52. goals_against
+   53. penalty_saves
+   54. save_pct
